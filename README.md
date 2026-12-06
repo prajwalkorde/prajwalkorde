@@ -28,7 +28,7 @@
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,50:164E63,100:0F766E&height=85&section=header&text=About%20Me&fontSize=28&fontColor=F8FAFC&fontAlignY=55&animation=fadeIn" width="100%" />
 </div>
 
 ## About Me
@@ -46,7 +46,7 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Tech%20Stack&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,50:164E63,100:0F766E&height=85&section=header&text=Tech%20Stack&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 </div>
 
 ## Technical Skills
@@ -112,7 +112,7 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Featured%20Project&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,50:164E63,100:0F766E&height=85&section=header&text=Featured%20Project&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 </div>
 
 ## Featured Projects
@@ -133,20 +133,16 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,50:164E63,100:0F766E&height=85&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 </div>
 
 ## GitHub Statistics
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prajwalkorde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalkorde&layout=compact&theme=tokyonight&hide_border=true" />
-
-  <br/>
-
-  <img width="65%" src="https://streak-stats.demolab.com?user=prajwalkorde&theme=tokyonight&hide_border=true" />
+  <img width="75%"
+       src="https://streak-stats.demolab.com?user=prajwalkorde&background=0B1220&ring=0F766E&fire=164E63&currStreakLabel=F8FAFC&sideLabels=F8FAFC&dates=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=164E63&hide_border=true"
+       alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -161,14 +157,12 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
   <a href="https://www.prajwal.cc">Portfolio</a> •
   <a href="https://github.com/prajwalkorde">GitHub</a>
 
-  <br/><br/>
+  <br/>
 
   <i>Learn by building. Improve by debugging. Deliver by automating.</i>
 
-  <br/><br/>
+  <br/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
-
-**⭐️ From [prajwalkorde](https://github.com/prajwalkorde) — Made with 💜 in Markdown**
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:164E63,100:0F766E&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
 
 </div>
