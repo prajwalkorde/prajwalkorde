@@ -27,6 +27,10 @@
 
 ---
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
+
 ## About Me
 
 I'm an MCA graduate interested in building reliable cloud infrastructure, automating systems, and developing Python backend applications.
@@ -40,6 +44,10 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 - Interested in Linux internals, automation, cloud engineering and backend development.
 
 ---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Tech%20Stack&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
 
 ## Technical Skills
 
@@ -103,15 +111,19 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 
 ---
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Featured%20Project&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
+
 ## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
 | [MaskVision](https://github.com/prajwalkorde/MaskVision) | Python-based image analysis project. | Python |
+| [Nexus Pulse](https://github.com/prajwalkorde/learning_fastapi) | Employees Management System | FastAPI, React, Postgres |
 | [Cred_card](https://github.com/prajwalkorde/Cred_card) | Machine learning-based credit card fraud detection. | Python, ML |
 | [StockPred](https://github.com/prajwalkorde/StockPred) | Stock prediction experiments. | Python, ML |
 | [E-com](https://github.com/prajwalkorde/E-com) | Static e-commerce website. | HTML, CSS, JavaScript |
-| [StaticNetflixPage](https://github.com/prajwalkorde/StaticNetflixPage) | Netflix-inspired frontend interface. | HTML, CSS |
 
 ### Other Engineering Work
 
@@ -120,16 +132,9 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 
 ---
 
-## Currently Exploring
-
-- Linux administration and system internals.
-- Bash and Python automation.
-- Docker and Kubernetes fundamentals.
-- Terraform and Infrastructure as Code.
-- Cloud deployment, monitoring and troubleshooting.
-- Building and deploying Python backend services.
-
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+</div>
 
 ## GitHub Statistics
 
@@ -162,6 +167,8 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 
   <br/><br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0891B2&height=100&section=footer" width="100%" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
+
+**⭐️ From [prajwalkorde](https://github.com/prajwalkorde) — Made with 💜 in Markdown**
 
 </div>
