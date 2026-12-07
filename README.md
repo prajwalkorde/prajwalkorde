@@ -163,6 +163,6 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 
   <br/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:164E63,100:0F766E&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:164E63,100:0F766E&height=190&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
 
 </div>
