@@ -38,9 +38,9 @@ I'm an MCA graduate interested in building reliable cloud infrastructure, automa
 I enjoy understanding how systems work behind the scenes — from Linux processes and networking to cloud infrastructure and application deployment.
 
 - Completed the **AWS re/Start** cloud training program.
-- Completed a 3-month internship at **DevAngles Software Pvt. Ltd.**, working with GCP and DevOps workflows.
+- Completed a 3-month internship, working with GCP and DevOps workflows.
 - Hands-on exposure to AWS, Google Cloud, Linux, CI/CD and cloud troubleshooting.
-- Experience developing Python Flask applications with REST APIs, PostgreSQL and JWT authentication.
+- Experience developing Python FastAPI applications with REST APIs, PostgreSQL and React.
 - Interested in Linux internals, automation, cloud engineering and backend development.
 
 ---
@@ -103,7 +103,7 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 - AWS infrastructure, Linux, Python, networking, databases and security.
 - Hands-on exposure to core AWS services.
 
-**DevAngles Software Pvt. Ltd. — GCP & DevOps Internship**
+**GCP & DevOps Internship**
 
 - Worked with Compute Engine, BigQuery, Firestore and Cloud Run.
 - Worked with Cloud Build and Cloud Logging.
@@ -140,7 +140,7 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 
 <div align="center">
 
-  <img width="75%"
+  <img width="78%"
        src="https://streak-stats.demolab.com?user=prajwalkorde&background=0B1220&ring=0F766E&fire=164E63&currStreakLabel=F8FAFC&sideLabels=F8FAFC&dates=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=164E63&hide_border=true"
        alt="GitHub Contribution Streak" />
 
