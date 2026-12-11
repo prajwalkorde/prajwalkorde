@@ -155,7 +155,7 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
   <a href="mailto:prajwalrk3071@gmail.com">Email</a> •
   <a href="https://www.linkedin.com/in/prajwal-korde-67974420b">LinkedIn</a> •
   <a href="https://www.prajwal.cc">Portfolio</a> •
-  <a href="https://github.com/prajwalkorde">GitHub</a>
+  <a href="https://hackerrank.com/profile/prajwalkorde">HackerRank</a>
 
   <br/>
 
