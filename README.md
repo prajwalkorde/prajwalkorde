@@ -152,9 +152,12 @@ I enjoy understanding how systems work behind the scenes — from Linux processe
 
 <div align="center">
 
-  <a href="mailto:prajwalrk3071@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/prajwal-korde-67974420b">LinkedIn</a> •
-  <a href="https://www.prajwal.cc">Portfolio</a> •
+  <a href="mailto:prajwalrk3071@gmail.com">Email</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/prajwal-korde-67974420b">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.prajwal.cc">Portfolio</a>
+  &nbsp; • &nbsp;
   <a href="https://hackerrank.com/profile/prajwalkorde">HackerRank</a>
 
   <br/>
